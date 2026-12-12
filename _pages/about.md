@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Hi, this is Haoxiang 'Tony' Zhang"
+title: "Hi, this is Haoxiang (Tony) Zhang"
 author_profile: true
 redirect_from: 
   - /about/
