@@ -16,7 +16,7 @@ When a robot enters a human-centered space, it meets its direct users and, far m
 My research explores **how robots can learn and represent the implicit values of non-users, so that robots shoulder their share of the cost of fitting in, and coexistence is built together with the people already there.**
 
 
-<img src="/images/melon.jpg" alt="Melon, my dog" style="float:left; width:96px; height:96px; border-radius:50%; object-fit:cover; margin:4px 16px 8px 0;">
+<img src="images/melon.JPG" alt="Melon, my dog" style="float:left; width:96px; height:96px; border-radius:50%; object-fit:cover; margin:4px 16px 8px 0;">
 
 This question started with my dog, Melon, who was nearly hit by a delivery robot on our sidewalk and has been wary of them ever since. That encounter led to my [first study](https://doi.org/10.1145/3859975.3859990) on how robots can navigate around companion animals without causing stress.
 
